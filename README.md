@@ -8,9 +8,9 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-azazex-bitcoin-price-c
 
 ## The forecast
 
-> BTC/USD $54,850, 21:00 WIB (14:00 UTC) 5 Dec 2026. Quantum flush $59,600->$50,100 liquidated $2.64B; $50k held 3x, spot $52,220 (+0.5% 24h). Saturday short-covering retraces half the leg: ($59,600+$50,100)/2=$54,850, under Dec 4's $55,060 high. Wrong if an hour closes <$50,100.
+> BTC/USD $49,463, 21:00 WIB (14:00 UTC) 5 Dec 2026. Capitulation spot $45,607 (-15.3% 24h, $79.9B vol) nears the $45,263 measured-move low. Post-capitulation short-covering retraces 50%: ($53,662+$45,263)/2=$49,463, under broken $50,091 shelf. Wrong if an hour closes <$45,263.
 
-278 UTF-8 characters, one line, one number.
+276 UTF-8 characters, one line, one number.
 
 ## How it works
 
@@ -24,7 +24,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Why this number
 
-Spot was $52,220 (+0.5% in 24h, CoinGecko, 4 Dec 2026 19:32 WIB) after a week that fell from $61,566. The quantum-headline flush ran $59,600 → $50,100 and liquidated about $2.64B, yet $50,000 held on three tests: forced sellers are cleared and price is stabilizing. The target hour falls on a Saturday, when thin books let short-covering travel further, so the relief bounce retraces half the flush leg — ($59,600 + $50,100) / 2 = $54,850 — landing just under Dec 4's $55,060 bounce high. An hourly close under $50,100 voids the call. The field's median call was $52,600, clustered on a generic 38.2% retrace; this entry derives its number from the measured leg instead.
+Spot was $45,607 (-15.3% in 24h, $79.9B volume, CoinGecko, 5 Dec 2026 05:50 WIB) after the $50,091 shelf that held through Dec 4 (range $54,919–$50,091) broke overnight. The breakdown's measured move — $50,091 − ($54,919 − $50,091) = $45,263 — is completing into a capitulation print, $344 above spot when written, so the forecast says "nears" rather than claiming an unprinted level. A completed measured move on climax volume is where forced selling ends; the target hour falls on a Saturday, when thin books let short-covering travel further, so the bounce retraces 50% of the 24h leg — ($53,662 + $45,263) / 2 = $49,463 — retesting the broken $50,091 shelf from below. An hourly close under $45,263 voids the call. This Round 2 revision replaces the Round 1 call ($54,850), whose $50,100 invalidation broke overnight; neighbouring Round 1 calls clustered on $54k retrace bounces above the broken shelf, so this entry rebuilds on the live tape instead.
 
 ## License
 
